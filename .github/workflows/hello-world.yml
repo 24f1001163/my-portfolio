@@ -1,0 +1,22 @@
+name: Hello World Workflow
+
+on:
+  push:           # Trigger when code is pushed
+    branches:
+      - main      # Runs only on the main branch
+  workflow_dispatch:  # Allows manual triggering
+
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest  # Runs on Ubuntu
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4  # Checkout code
+
+      - name: Print Hello Message
+        run: echo "Hello, GitHub Actions!"
+
+      - name: "24f1001163@ds.study.iitm.ac.in"  # ✅ Wrapped email in DOUBLE QUOTES
+        run: |
+          echo "This step contains my email: 24f1001163@ds.study.iitm.ac.in"
